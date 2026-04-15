@@ -33,4 +33,4 @@
 - Обычное использование
 - Получение исключения
 
-    [Ссылка](https://github.com/Frensqq/encodingChange) на проект с тестами
+* **[Ссылка](https://github.com/Frensqq/encodingChange) на проект с тестами**
