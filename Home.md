@@ -23,6 +23,7 @@
 ## Релиз пакета
 
 Актуальная версия 1.0.3
+
 [Ссылка](https://github.com/Frensqq/encodingChange/releases/tag/1.0.3) на релиз
 
 ## Проект с тестами библиотеки
